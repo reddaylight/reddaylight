@@ -1,0 +1,119 @@
+<svg width="880" height="240" viewBox="0 0 880 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="880" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060b17"/>
+      <stop offset="52%" stop-color="#0b152b"/>
+      <stop offset="100%" stop-color="#081124"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="880" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="48%" stop-color="#6366f1" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="650" y1="40" x2="810" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(730 115) rotate(90) scale(135 160)">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#060b17" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 30) rotate(90) scale(130 240)">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#060b17" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="238" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .pulse-dot { animation: pulseOpacity 2.2s ease-in-out infinite; }
+    .orbit-slow { transform-origin: 732px 120px; animation: spinSlow 24s linear infinite; }
+    .orbit-rev { transform-origin: 732px 120px; animation: spinRev 16s linear infinite; }
+    .radar-ring { transform-origin: 732px 120px; animation: ringPulse 3.6s ease-out infinite; }
+    .cursor-blink { animation: blink 1.1s step-end infinite; }
+    @keyframes pulseOpacity { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes ringPulse { 0% { transform: scale(0.55); opacity: 0.7; } 100% { transform: scale(1.25); opacity: 0; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background + Tech Grid + Ambient Glows -->
+    <rect x="0" y="0" width="880" height="240" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="880" height="240" fill="url(#gridPattern)"/>
+    <rect x="0" y="0" width="880" height="240" fill="url(#glowLeft)"/>
+    <rect x="0" y="0" width="880" height="240" fill="url(#glowCyan)"/>
+
+    <!-- Top subtle highlight line -->
+    <line x1="60" y1="1.5" x2="820" y2="1.5" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Status Pill -->
+    <rect x="44" y="34" width="246" height="26" rx="13" fill="#0f172a" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
+    <circle cx="60" cy="47" r="4" fill="#34d399" class="pulse-dot"/>
+    <text x="72" y="51" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.08em">ONLINE · AI &amp; INDIE BUILDER</text>
+
+    <!-- Main Identity Title -->
+    <text x="44" y="114" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="44" font-weight="800" letter-spacing="-0.03em">reddaylight</text>
+    <text x="292" y="110" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="500">//</text>
+    <text x="322" y="110" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="600">比奇堡-堡长</text>
+
+    <!-- Terminal Subtitle -->
+    <rect x="44" y="132" width="510" height="34" rx="9" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b" stroke-width="1"/>
+    <text x="58" y="153" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">❯</text>
+    <text x="74" y="153" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">AI 应用实践 · 独立开发者 · 效率折腾玩家 — ship fast, zero friction</text>
+    <rect x="536" y="143" width="7" height="13" rx="1.5" fill="#38bdf8" class="cursor-blink"/>
+
+    <!-- Bottom Focus Chips -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      <rect x="44" y="184" width="114" height="24" rx="6" fill="#1e293b" fill-opacity="0.72" stroke="#334155" stroke-width="1"/>
+      <text x="101" y="200" text-anchor="middle" fill="#93c5fd">AI WORKFLOWS</text>
+
+      <rect x="168" y="184" width="116" height="24" rx="6" fill="#1e293b" fill-opacity="0.72" stroke="#334155" stroke-width="1"/>
+      <text x="226" y="200" text-anchor="middle" fill="#67e8f9">INDIE HACKING</text>
+
+      <rect x="294" y="184" width="132" height="24" rx="6" fill="#1e293b" fill-opacity="0.72" stroke="#334155" stroke-width="1"/>
+      <text x="360" y="200" text-anchor="middle" fill="#a5b4fc">MACOS &amp; WINDOWS</text>
+
+      <rect x="436" y="184" width="118" height="24" rx="6" fill="#1e293b" fill-opacity="0.72" stroke="#334155" stroke-width="1"/>
+      <text x="495" y="200" text-anchor="middle" fill="#6ee7b7">EFFICIENCY LAB</text>
+    </g>
+
+    <!-- Right-side Animated Orbital Radar / Core Visual -->
+    <g>
+      <circle cx="732" cy="120" r="82" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="732" cy="120" r="62" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2" class="radar-ring"/>
+      <circle cx="732" cy="120" r="56" stroke="url(#ringGrad)" stroke-width="1.5" stroke-dasharray="28 14" class="orbit-slow"/>
+      <circle cx="732" cy="120" r="36" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="12 10" class="orbit-rev"/>
+
+      <!-- Orbiting nodes -->
+      <g class="orbit-slow">
+        <circle cx="732" cy="64" r="4.5" fill="#38bdf8"/>
+        <circle cx="732" cy="64" r="8.5" fill="#38bdf8" fill-opacity="0.22"/>
+      </g>
+      <g class="orbit-rev">
+        <circle cx="768" cy="120" r="3.5" fill="#34d399"/>
+        <circle cx="696" cy="120" r="3.5" fill="#818cf8"/>
+      </g>
+
+      <!-- Center Core Emblem -->
+      <rect x="708" y="96" width="48" height="48" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.4"/>
+      <path d="M722 114h20m0 0-5-5m5 5-5 5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M742 126h-20m0 0 5 5m-5-5 5-5" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="878" height="238" rx="18" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
