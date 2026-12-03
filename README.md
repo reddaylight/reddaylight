@@ -5,9 +5,11 @@
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/AI_Applications-0ea5e9?style=for-the-badge&logo=openai&logoColor=white" alt="AI Applications" />
-  <img src="https://img.shields.io/badge/Indie_Developer-6366f1?style=for-the-badge&logo=rocket&logoColor=white" alt="Indie Developer" />
-  <img src="https://img.shields.io/badge/Efficiency_Builder-10b981?style=for-the-badge&logo=lightning&logoColor=white" alt="Efficiency Builder" />
+  <a href="https://reddaylight.github.io">
+    <img src="https://img.shields.io/badge/🌐_Interactive_Portfolio-reddaylight.github.io-0ea5e9?style=for-the-badge" alt="Interactive Portfolio" />
+  </a>
+  <img src="https://img.shields.io/badge/AI_Applications-6366f1?style=for-the-badge&logo=openai&logoColor=white" alt="AI Applications" />
+  <img src="https://img.shields.io/badge/Indie_Developer-10b981?style=for-the-badge&logo=rocket&logoColor=white" alt="Indie Developer" />
   <img src="https://img.shields.io/badge/macOS_%26_Windows-1e293b?style=for-the-badge&logo=apple&logoColor=38bdf8" alt="macOS & Windows" />
 </div>
 
@@ -35,12 +37,12 @@ philosophy: "Less friction, faster feedback, ship real tools."
         <strong>🚀 WarpDrop — 极速局域网双端快传</strong>
       </a>
       <br/><br/>
-      解决 Mac 与 Windows 多设备传文件痛点的开源桌面客户端：同一 Wi-Fi 自动发现、<strong>6 通道并行 TCP</strong>、整个文件夹无损直传、小文件零握手流水线、CRC32 硬件级实时校验。
+      解决 Mac 与 Windows 多设备传文件痛点的开源桌面客户端：同一 Wi-Fi 自动发现、<strong>6 通道并行 TCP</strong>、<strong>自动反向穿透绕过防火墙</strong>、整个文件夹无损直传、CRC32 硬件级实时校验。
       <br/><br/>
       <a href="https://github.com/reddaylight/warpdrop/releases">
-        <img src="https://img.shields.io/badge/Download-macOS_%26_Windows-0ea5e9?style=flat-square&logo=github" alt="Download WarpDrop" />
+        <img src="https://img.shields.io/badge/Download-v1.1.0_macOS_%26_Windows-0ea5e9?style=flat-square&logo=github" alt="Download WarpDrop" />
       </a>
-      <img src="https://img.shields.io/badge/Peak-748_MB%2Fs-10b981?style=flat-square" alt="748 MB/s" />
+      <img src="https://img.shields.io/badge/Peak-780%2B_MB%2Fs-10b981?style=flat-square" alt="780+ MB/s" />
       <img src="https://img.shields.io/badge/Electron-Node.js-334155?style=flat-square" alt="Electron" />
     </td>
     <td width="50%" valign="top">
