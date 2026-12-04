@@ -34,16 +34,16 @@ philosophy: "Less friction, faster feedback, ship real tools."
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/reddaylight/warpdrop">
-        <strong>🚀 WarpDrop — 极速局域网双端快传</strong>
+        <strong>🚀 WarpDrop — 极速局域网双端文件 &amp; 代码文本快传</strong>
       </a>
       <br/><br/>
-      解决 Mac 与 Windows 多设备传文件痛点的开源桌面客户端：同一 Wi-Fi 自动发现、<strong>6 通道并行 TCP</strong>、<strong>自动反向穿透绕过防火墙</strong>、整个文件夹无损直传、CRC32 硬件级实时校验。
+      解决 Mac 与 Windows 互传痛点的零依赖开源桌面客户端：同一 Wi-Fi 自动发现、<strong>8 通道并行 TCP Turbo 引擎</strong>、<strong>常驻 ROLE_SIGNAL 防火墙免配置反向穿透</strong>、<strong>跨机 Markdown / SQL / JSON 实时解析与一键美化</strong>、CRC32 硬件级实时校验。
       <br/><br/>
       <a href="https://github.com/reddaylight/warpdrop/releases">
-        <img src="https://img.shields.io/badge/Download-v1.1.0_macOS_%26_Windows-0ea5e9?style=flat-square&logo=github" alt="Download WarpDrop" />
+        <img src="https://img.shields.io/github/v/release/reddaylight/warpdrop?style=flat-square&logo=github&color=0ea5e9&label=Download" alt="Download WarpDrop" />
       </a>
-      <img src="https://img.shields.io/badge/Peak-780%2B_MB%2Fs-10b981?style=flat-square" alt="780+ MB/s" />
-      <img src="https://img.shields.io/badge/Electron-Node.js-334155?style=flat-square" alt="Electron" />
+      <img src="https://img.shields.io/badge/Peak-775%2B_MB%2Fs-10b981?style=flat-square" alt="775+ MB/s" />
+      <img src="https://img.shields.io/badge/MD%20%7C%20SQL%20%7C%20JSON-Parser-6366f1?style=flat-square" alt="MD SQL JSON Parser" />
     </td>
     <td width="50%" valign="top">
       <strong>🧪 AI &amp; Efficiency Lab（持续孵化中）</strong>
