@@ -44,7 +44,7 @@
 
   <!-- Right Panel: Language Breakdown -->
   <text x="472" y="42" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.08em">LANGUAGE RADAR</text>
-  <text x="836" y="42" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SYNCED 2026-12-09</text>
+  <text x="836" y="42" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SYNCED 2026-12-10</text>
 
   <rect x="472" y="74" width="364" height="10" rx="5" fill="#1e293b"/>
   <g clip-path="url(#barClip)">
